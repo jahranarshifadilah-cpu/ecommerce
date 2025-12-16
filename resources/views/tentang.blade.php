@@ -18,7 +18,7 @@
     </style>
 </head>
 <body>
-    <h1>Toko RUNZ KBR</h1>
+    <h1>Toko Baju Distroy</h1>
     <p>Selamat datang di toko online kami.</p>
     <p>Dibuat dengan menggunakan otak dan kemampuan khusus.</p>
 
